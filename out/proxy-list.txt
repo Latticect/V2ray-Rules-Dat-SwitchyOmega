@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-03 02:34:10
+; 更新时间：2026-12-04 06:19:20
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -18000,6 +18000,7 @@
 *.paywb.com
 *.paywb.ru
 *.payypal.com
+*.payzonaecom.com
 *.pbabes.com
 *.pbjar1205.pro
 *.pbs.org
@@ -23679,6 +23680,7 @@
 *.viber.co
 *.viber.com
 *.viber.me
+*.vibes.ai
 *.victimsofcommunism.org
 *.vid.me
 *.vidble.com
@@ -25922,6 +25924,7 @@
 *.yb-payment.ru
 *.yccdn.ru
 *.yclients.com
+*.yclients.ru
 *.ycombinator.com
 *.ydb.tech
 *.ydn.com.tw
