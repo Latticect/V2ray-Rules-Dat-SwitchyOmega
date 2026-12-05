@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-04 19:41:01
+; 更新时间：2026-12-05 12:45:04
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -17515,6 +17515,7 @@
 *.open.firstory.me
 *.openai.com
 *.openai.org
+*.openaimerge.com
 *.openamt.com
 *.openapiplatform.com
 *.openapiservice.com
@@ -19163,6 +19164,7 @@
 *.qcomgeo2.com
 *.qctconnect.com
 *.qdiehzz7.me
+*.qgcmz.com
 *.qgirl.com.tw
 *.qi-gong.me
 *.qianbai.tw
@@ -20219,6 +20221,7 @@
 *.search.aol.com
 *.search.com
 *.search.xxx
+*.searchgpt.com
 *.searchlightpictures.com
 *.searx.me
 *.seasidestory.tokyo
@@ -24372,6 +24375,7 @@
 *.waccas.com
 *.wadax.ne.jp
 *.waffle1999.com
+*.waifulabs.com
 *.waildberies.ru
 *.wainao.me
 *.waisongcha.com
@@ -25351,6 +25355,7 @@
 *.xn--ruq8a011kt6y.xn--hxt814e
 *.xn--sgt856gbjl.cc
 *.xn--sjqr38j.com
+*.xn--tiq30f9x7a5ym3tz.com
 *.xn--tkry91n.com
 *.xn--u2u927b.com
 *.xn--ubt498knmf.com
