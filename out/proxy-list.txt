@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-09 15:59:25
+; 更新时间：2026-12-10 19:34:49
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -17069,7 +17069,6 @@
 *.ntp.t.ring.gr.jp
 *.ntp.tohoku.ac.jp
 *.ntp.tut.ac.jp
-*.ntp.ufe.cz
 *.ntp0.ring.gr.jp
 *.ntp1.jst.mfeed.ad.jp
 *.ntp1.plala.or.jp
@@ -19285,6 +19284,8 @@
 *.qwant.de
 *.qwant.fr
 *.qwant.it
+*.qwen.ai
+*.qwenlm.ai
 *.qysg.cc
 *.qysg7.buzz
 *.qysg8.buzz
@@ -22498,7 +22499,6 @@
 *.time-messenger.ru
 *.time.com
 *.time.gov
-*.time.nrc.ca
 *.timefxapp.com
 *.timelinestoryteller.com
 *.timerbank.ru
@@ -26868,12 +26868,9 @@ ntdofifreemobile-tgc.cdn.hinet.net
 ntdofifreepc-tgc.cdn.hinet.net
 ntdofifreetv-tgc.cdn.hinet.net
 ntdofifreevcpc-tgc.cdn.hinet.net
-ntp-b.nist.gov
-ntp-c.colorado.edu
-ntp-d.nist.gov
-ntp-wwv.nist.gov
 ntp.time.nl
 ntp.ubuntu.com
+ntp.ufe.cz
 ntp0.ntp-servers.net
 ntp1.ntp-servers.net
 ntp1.time.nl
@@ -27070,6 +27067,7 @@ static.siege-amazon.com
 statics-marketingsites-eas-ms-com.akamaized.net
 statics-marketingsites-eus-ms-com.akamaized.net
 statics-marketingsites-wcus-ms-com.akamaized.net
+stdtime.gov.hk
 steambroadcast.akamaized.net
 steamcdn-a.akamaihd.net
 steamcloudsweden.blob.core.windows.net
@@ -27112,11 +27110,16 @@ time-e-wwv.nist.gov
 time.apple.com
 time.asia.apple.com
 time.aws.com
+time.chu.nrc.ca
 time.cloudflare.com
 time.euro.apple.com
 time.facebook.com
 time.google.com
+time.hko.hk
 time.nist.gov
+time.nrc.ca
+time.smg.gov.mo
+time.ufe.cz
 time.windows.com
 time1.facebook.com
 time1.google.com
@@ -27161,11 +27164,7 @@ ubistatic7-a.akamaihd.net
 ubistatic8-a.akamaihd.net
 ubistatic9-a.akamaihd.net
 ulrichsweb.serialssolutions.com
-ut1-time.colorado.edu
 ut1-wwv.nist.gov
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 uts-api.itunes.apple.com
 ve-dash-uk-live.akamaized.net
 ve-uhd-push-uk-live.akamaized.net
