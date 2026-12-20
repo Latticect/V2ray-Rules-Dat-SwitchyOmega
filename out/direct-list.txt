@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-19 10:43:31
+; 更新时间：2026-12-20 10:25:59
 ; cn域名都不走代理
 *.cn
 
@@ -33107,6 +33107,7 @@ ff00:*
 *.flash8.net
 *.flash8f.com
 *.flashcat.cloud
+*.flashduty.com
 *.flashgame163.com
 *.flashgene.com
 *.flashkrypton.com
