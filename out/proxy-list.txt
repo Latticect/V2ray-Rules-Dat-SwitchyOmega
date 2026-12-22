@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-21 10:43:28
+; 更新时间：2026-12-22 12:21:00
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -24198,6 +24198,7 @@
 *.voicettank.org
 *.vokevr.com
 *.vol.moe
+*.volna.top
 *.volvo
 *.volvo-truck.nl
 *.volvo.ca
