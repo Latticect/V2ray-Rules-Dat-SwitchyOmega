@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-25 11:25:52
+; 更新时间：2026-12-26 11:25:11
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -24714,6 +24714,7 @@
 *.weldberies.ru
 *.weldberres.ru
 *.weldberric.ru
+*.welib.gl
 *.wellberes.ru
 *.wellberies.ru
 *.wellfuckedwife.com
