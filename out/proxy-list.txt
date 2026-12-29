@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-28 11:25:16
+; 更新时间：2026-12-29 12:59:11
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -274,6 +274,8 @@
 *.2kweb.online
 *.2lib.org
 *.2mdn-cn.net
+*.2mdn-cn.net
+*.2mdn.net
 *.2mdn.net
 *.2o7.net
 *.2w.ru
@@ -612,6 +614,7 @@
 *.a-msedge.net
 *.a-normal-day.com
 *.a-teenz.com
+*.a.mts.ru
 *.a0pple.net
 *.a1av.xyz
 *.a2z.com
@@ -748,6 +751,8 @@
 *.activpn.com
 *.actualidad-rt.com
 *.aculo.us
+*.ad.games.dmm.com
+*.ad.mail.ru
 *.ad69.com
 *.adam.jp
 *.adanaatikhaber.com
@@ -768,6 +773,7 @@
 *.addyoutube.com
 *.adelaidenow.com.au
 *.adfox.ru
+*.adfox.yandex.ru
 *.adgoogle.net
 *.adguard-dns.com
 *.adguard-dns.io
@@ -870,6 +876,8 @@
 *.admeld.com
 *.admetrica.ru
 *.admob-cn.com
+*.admob-cn.com
+*.admob.com
 *.admob.com
 *.adobe-aemassets-value.com
 *.adobe-audience-finder.com
@@ -918,12 +926,22 @@
 *.adpl.org.hk
 *.adporn.cc
 *.adpornu.xyz
+*.ads-api.duolingo.com
 *.ads-pixiv.net
 *.ads-twitter.com
+*.ads-twitter.com
+*.ads.sber.ru
+*.ads.viqeo.tv
+*.ads.yahoo.com
+*.ads.yandex.ru
+*.ads.yandex
+*.ads.youtube.com
 *.adsadvisor.io
+*.adsense.com
 *.adsense.com
 *.adsensecustomsearchads.com
 *.adsenseformobileapps.com
+*.adservice.google.com
 *.adsgram.ai
 *.adskcloud.com
 *.adskcloud.net
@@ -934,6 +952,7 @@
 *.adtcc.com
 *.adtidy.net
 *.adtidy.org
+*.adtrafficquality.google
 *.adult
 *.adult-doujin-free-information-bureau.officialblog.jp
 *.adult-h.com
@@ -994,13 +1013,19 @@
 *.adultvideodump.com
 *.adultvideotop.com
 *.adultvirtualworlds.net
+*.adv.vk.com
+*.adv.yandex.com
+*.adv.yandex.ru
 *.advancediddetection.com
 *.advanscene.com
 *.adventofcode.com
 *.adventuresbydisney.com
 *.advertfan.com
 *.advertisercommunity.com
+*.advertisercommunity.com
 *.advertiserscommunity.com
+*.advertising.adobe.com
+*.advertising.apple.com
 *.adwords-community.com
 *.adwords.com
 *.adwordsexpress.com
@@ -1352,12 +1377,12 @@
 *.aliasvisualizationstudio.com
 *.aliaswavefront.com
 *.alibabacloud.co.in
-*.alibabacloud.com
 *.alibabacloud.com.au
 *.alibabacloud.com.hk
 *.alibabacloud.com.my
 *.alibabacloud.com.sg
 *.alibabacloud.com.tw
+*.alibabacloud.com
 *.alibabacloudsso.com
 *.alicloud.com
 *.alienware.ae
@@ -1503,6 +1528,7 @@
 *.alpherafs.in
 *.alpherafs.my
 *.alpinelinux.org
+*.alt-ad.mail.ru
 *.alt.com
 *.altera.co.jp
 *.altera.com
@@ -1694,6 +1720,7 @@
 *.amzndns.net
 *.amzndns.org
 *.amznl.com
+*.an.yandex.ru
 *.anacams.com
 *.anaconda.cloud
 *.anaconda.com
@@ -1716,6 +1743,12 @@
 *.analscreen.com
 *.analtime.org
 *.analvids.com
+*.analytics-alv.google.com
+*.analytics.cloud.unity3d.com
+*.analytics.facebook.com
+*.analytics.tiktok.com
+*.analytics.vk.com
+*.analytics.vpc.duolingo.com
 *.analytictech.com
 *.anandtech.com
 *.anatomy.tv
@@ -1845,6 +1878,7 @@
 *.apat1989.org
 *.apexlegends.com
 *.apexprint.com.hk
+*.api-adservices.apple.com
 *.api-extractor.com
 *.api.ai
 *.api.moomoobull.com
@@ -1878,8 +1912,11 @@
 *.app-ads-services.com
 *.app-analytics-services-att.com
 *.app-analytics-services.com
+*.app-analytics-services.com
 *.app-dynamics.com
 *.app-measurement-cn.com
+*.app-measurement-cn.com
+*.app-measurement.com
 *.app-measurement.com
 *.app-pay.jp
 *.app-store.wang
@@ -2224,6 +2261,10 @@
 *.applw.com
 *.appmedia.jp
 *.appmediagroup.com
+*.appmetrica.yandex.com
+*.appmetrica.yandex.net
+*.appmetrica.yandex.ru
+*.appmetrica.yango.com
 *.approvedusedbmw.com
 *.apps.evozi.com
 *.apps5.oingo.com
@@ -4620,6 +4661,7 @@
 *.brotli.org
 *.brourou.com
 *.browser.events.data.msn.cn
+*.browser.events.data.msn.com
 *.browser.kagi.com
 *.browser.run
 *.browserleaks.com
@@ -4628,6 +4670,7 @@
 *.brutaltgp.com
 *.bs-adreview.com
 *.bs-awh.ne.jp
+*.bs.yandex.ru
 *.bsappapi.cc
 *.bsappapi.com
 *.bscdnweb.com
@@ -4852,6 +4895,7 @@
 *.cadmep.com
 *.cadoverlay.com
 *.cadren.com
+*.cafe.github.com
 *.cafr.ca
 *.cai21.xyz
 *.caice.com
@@ -5199,6 +5243,7 @@
 *.cdnvideohub.com
 *.cdnxxx-proxy.co
 *.cdnxxx-proxy.xyz
+*.cdp.cloud.unity3d.com
 *.cdp1998.org
 *.cdp2006.org
 *.cdpeu.org
@@ -5512,6 +5557,8 @@
 *.ciangroup.ru
 *.cibank.ru
 *.cici.com
+*.cici.com
+*.ciciai.com
 *.ciciai.com
 *.ciciaicdn.com
 *.ciciq.net
@@ -5626,6 +5673,7 @@
 *.claudeusercontent.com
 *.clawhub.ai
 *.clck.ru
+*.clck.yandex.ru
 *.clco.cc
 *.cldr.unicode.org
 *.clearasil.us
@@ -5637,6 +5685,7 @@
 *.click-url.com
 *.clickedu.co.uk
 *.clickserve.cc-dt.com
+*.clickstream.sberbank.ru
 *.climate-server.com
 *.cline.bot
 *.clinica-tibet.ru
@@ -5855,6 +5904,8 @@
 *.collection-3d.com
 *.collectionofbestporn.com
 *.collective99.com
+*.collector.github.com
+*.collector.xhamster.com
 *.colleee.net
 *.collegejournal.com
 *.collegepornonly.com
@@ -5914,6 +5965,7 @@
 *.conair.me
 *.conan.xxx
 *.conda.io
+*.config.uca.cloud.unity3d.com
 *.connaissancesfinancierespratiques.ca
 *.connect-in-canada.com
 *.connectcommerce.hk
@@ -6004,6 +6056,7 @@
 *.cotweet.com
 *.cougarsexmovies.com
 *.counter.social
+*.counter.yandex.ru
 *.coupang.com
 *.coupangcdn.com
 *.couplecam.co.uk
@@ -6018,6 +6071,7 @@
 *.covid19-rx.org
 *.covid19rx.org
 *.cowboom.com
+*.coze.com
 *.coze.com
 *.cozydrdrebeats.com
 *.cp44.net
@@ -6343,6 +6397,7 @@
 *.data-tscbank.ru
 *.data-vocabulary.org
 *.data.com
+*.data.microsoft.com
 *.data18.com
 *.databank.ru
 *.datacloudmy.com
@@ -7166,9 +7221,11 @@
 *.doubibackup.com
 *.doubiyunbackup.com
 *.doubleclick-cn.net
+*.doubleclick-cn.net
 *.doubleclick.cn
 *.doubleclick.com
 *.doubleclick.ne.jp
+*.doubleclick.net
 *.doubleclick.net
 *.doublethinklab.org
 *.douchi.space
@@ -7498,6 +7555,7 @@
 *.e-szigno.hu
 *.e-tugra.com
 *.e-zone.com.hk
+*.e.mindbox.ru
 *.e123.hk
 *.e5.sk
 *.e53w.com
@@ -8776,6 +8834,7 @@
 *.fcebook.com
 *.fcebookk.com
 *.fcfacebook.com
+*.fcmatch.google.com
 *.fcw.xxx
 *.fcww0.com
 *.fdacebook.info
@@ -9673,6 +9732,7 @@
 *.g.ai
 *.g.co
 *.g.dev
+*.g.mindbox.ru
 *.g.page
 *.g0v.social
 *.g1.com.br
@@ -9880,6 +9940,7 @@
 *.gemfire.net
 *.gemfury.com
 *.gemini.com
+*.gemini.yahoo.com
 *.gemma.ai
 *.gen.lib.rus.ec
 *.genbank.ru
@@ -10307,6 +10368,8 @@
 *.google
 *.google-access.net
 *.google-analytics-cn.com
+*.google-analytics-cn.com
+*.google-analytics.com
 *.google-analytics.com
 *.google-syndication.com
 *.google.ac
@@ -10519,11 +10582,15 @@
 *.google.ws
 *.googleacquisitionmigration.com
 *.googleadapis.com
+*.googleadapis.l.google.com
 *.googleads-cn.com
 *.googleads.com
 *.googleadservices-cn.com
+*.googleadservices-cn.com
+*.googleadservices.com
 *.googleadservices.com
 *.googleadsserving.cn
+*.googleanalytics.com
 *.googleanalytics.com
 *.googleapis-cn.com
 *.googleapis.cn
@@ -10558,6 +10625,8 @@
 *.googlemaps.com
 *.googlemashups.com
 *.googleoptimize-cn.com
+*.googleoptimize-cn.com
+*.googleoptimize.com
 *.googleoptimize.com
 *.googlepagecreator.com
 *.googlephotos.com
@@ -10569,14 +10638,23 @@
 *.googlestore.com
 *.googlesverige.com
 *.googlesyndication-cn.com
+*.googlesyndication-cn.com
+*.googlesyndication.com
 *.googlesyndication.com
 *.googletagmanager-cn.com
+*.googletagmanager-cn.com
+*.googletagmanager.com
 *.googletagmanager.com
 *.googletagservices-cn.com
+*.googletagservices-cn.com
+*.googletagservices.com
 *.googletagservices.com
 *.googletraveladservices-cn.com
+*.googletraveladservices-cn.com
+*.googletraveladservices.com
 *.googletraveladservices.com
 *.googleusercontent.com
+*.googlevads-cn.com
 *.googlevads-cn.com
 *.googleventures.com
 *.googlevideo.com
@@ -10657,6 +10735,8 @@
 *.grannylovesyoungcock.com
 *.grannytube.net
 *.granulate.io
+*.graph-fallback.instagram.com
+*.graph.instagram.com
 *.graph.org
 *.grapheneos.app
 *.grapheneos.ca
@@ -11927,6 +12007,9 @@
 *.i818hk.com
 *.i91dz.com
 *.iaablog.com
+*.iad.apple.com
+*.iads.unity3d.com
+*.iadsdk.apple.com
 *.iafd.com
 *.iam.soy
 *.iamakamai.com
@@ -12381,6 +12464,7 @@
 *.imtintl.com
 *.imzog.com
 *.in-bank.ru
+*.in.applicationinsights.azure.com
 *.inaporn.com
 *.inasian.club
 *.inbox.ru
@@ -12485,6 +12569,7 @@
 *.insiderintelligence.com
 *.insidevoa.com
 *.insight.tech
+*.insights-collector.gog.com
 *.instaadder.com
 *.instabang.com
 *.instachecker.com
@@ -14319,6 +14404,8 @@
 *.localxlist.org
 *.lockestek.com
 *.lockobank.ru
+*.log-upload-os.hoyoverse.com
+*.log.dzen.ru
 *.log.rw
 *.logi.com
 *.logicool.co.jp
@@ -14600,6 +14687,7 @@
 *.mahajantech.com
 *.mahjongsoul.com
 *.maidonanews.jp
+*.mail-ads.google.com
 *.mail-carrotquest.io
 *.mail.com
 *.mail.ru
@@ -14712,6 +14800,7 @@
 *.marketing-cloud.com
 *.marketing-nirvana.com
 *.marketingcloud.com
+*.marketingplatform.google.com
 *.marketo.co.uk
 *.marketo.com
 *.marketo.net
@@ -14920,6 +15009,7 @@
 *.mayijiejie.com
 *.maying.co
 *.mbeats-tech.com
+*.mc.yandex.ru
 *.mcadforums.com
 *.mcaf.ee
 *.mcafee.com
@@ -15117,6 +15207,11 @@
 *.meteorshowersonline.com
 *.meteum.ai
 *.metib.ru
+*.metrics.duolingo.com
+*.metrics.viqeo.tv
+*.metrika.yandex.com
+*.metrika.yandex.net
+*.metrika.yandex.ru
 *.metro.co.uk
 *.metro.taipei
 *.metrolife.ca
@@ -15710,6 +15805,7 @@
 *.mobile-icq.com
 *.mobile.de
 *.mobile01.com
+*.mobileads.google.com
 *.mobilefacebook.com
 *.mobileicq.com
 *.mobileid.ru
@@ -16030,6 +16126,9 @@
 *.mrtweet.com
 *.mrvideosdesexo.xxx
 *.ms-studiosmedia.com
+*.ms.dzen.ru
+*.ms.vk.com
+*.ms.vk.ru
 *.ms365surfaceoffer.com
 *.ms4dre.com
 *.msa-it.org
@@ -17362,6 +17461,7 @@
 *.oath.com
 *.oauthz.com
 *.objectarx.com
+*.obs.mts.ru
 *.observable.net
 *.obsrvbl.com
 *.obutsumania.com
@@ -17842,6 +17942,7 @@
 *.paerosnen.club
 *.page.link
 *.page3.com
+*.pagead.l.google.com
 *.pagecdn.com
 *.pagecdn.io
 *.pages.dev
@@ -17909,6 +18010,7 @@
 *.parstream.net
 *.parstream.org
 *.partmaker.com
+*.partnerad.l.google.com
 *.partnerstack.xyz
 *.partylikeits1986.org
 *.pascherbeatsmonster.com
@@ -18213,6 +18315,8 @@
 *.peoplenews.tw
 *.peopo.org
 *.pepabo.com
+*.perf-events.cloud.unity3d.com
+*.perf.cloud.unity3d.com
 *.perfect-privacy.com
 *.perfectgirls.net
 *.perfectgonzo.com
@@ -18392,6 +18496,7 @@
 *.pixapp.net
 *.pixar.com
 *.pixate.com
+*.pixel.facebook.com
 *.pixeldrain.com
 *.pixelqi.com
 *.pixfs.net
@@ -18995,6 +19100,7 @@
 *.prayforchina.net
 *.prcleader.org
 *.prcm.jp
+*.prd-lender.cdp.internal.unity3d.com
 *.pre-bmwgroup.jobs
 *.predb.me
 *.predictivetechnologies.com
@@ -19390,6 +19496,7 @@
 *.qzav.tv
 *.r-pool.net
 *.r-project.org
+*.r.mail.ru
 *.r0.ru
 *.r01.ru
 *.r10s.com
@@ -19408,6 +19515,7 @@
 *.rabbitsreviews.com
 *.rabota.by
 *.racked.com
+*.radar.imgsmail.ru
 *.radeon.com
 *.radgametools.com
 *.radian6.com
@@ -19691,6 +19799,7 @@
 *.registerhulu.com
 *.registeridm.com
 *.reiporno.com
+*.relap.mail.ru
 *.relateiq.com
 *.religionnews.com
 *.remirepo.net
@@ -20077,6 +20186,7 @@
 *.s-nbcnews.com
 *.s-rewards.hk
 *.s-xoom.com
+*.s.mindbox.ru
 *.s.team
 *.s1s1s1.com
 *.s2csntp.miz.nao.ac.jp
@@ -20439,7 +20549,6 @@
 *.serverlesslibrary.net
 *.services-apple.net
 *.services-exchange.com
-*.services.googleapis.cn
 *.serviceshp.com
 *.servicetalk.io
 *.serving-sys.com
@@ -21665,6 +21774,7 @@
 *.steemit.com
 *.steezylist.com
 *.steganos.com
+*.stel.com
 *.stellasora.global
 *.stellasora.jp
 *.stepdaughter.love
@@ -22077,6 +22187,8 @@
 *.tardigrade.io
 *.target
 *.target.com
+*.target.my.com
+*.target.vk.ru
 *.targetimg1.com
 *.tarkov.com
 *.taronews.tw
@@ -22202,6 +22314,7 @@
 *.telegramdownload.com
 *.telekom.com
 *.telekom.de
+*.telemetry.microsoft.com
 *.telemundo.com
 *.telerik.com
 *.telesco.pe
@@ -22598,8 +22711,15 @@
 *.tiktok-minis.com
 *.tiktok-row.net
 *.tiktok.com
+*.tiktok.com
+*.tiktokcdn-eu.com
 *.tiktokcdn-eu.com
 *.tiktokcdn-us.com
+*.tiktokcdn-us.com.edgesuite.net
+*.tiktokcdn-us.com
+*.tiktokcdn.com
+*.tiktokcdn.com.akamaized.net
+*.tiktokcdn.com.edgesuite.net
 *.tiktokcdn.com
 *.tiktokd.net
 *.tiktokd.org
@@ -22610,7 +22730,11 @@
 *.tiktokshop.com
 *.tiktokstaticb.com
 *.tiktokv.com
+*.tiktokv.com.edgekey.net
+*.tiktokv.com.edgesuite.net
+*.tiktokv.com
 *.tiktokv.eu
+*.tiktokv.us
 *.tiktokv.us
 *.tiktokvapp.com
 *.tiktokw.eu
@@ -22739,6 +22863,7 @@
 *.toomadporn.pro
 *.toon-3d.com
 *.toonsexblog.com
+*.top-fwz1.mail.ru
 *.top.tv
 *.top100nl.net
 *.top100sexgames.com
@@ -22837,7 +22962,9 @@
 *.tr.com
 *.trace-flow.ru
 *.tracfone.com
+*.tracker-api.my.com
 *.tracker.gg
+*.tracker.my.com
 *.tracker.network
 *.tracking-location.com
 *.tradeup.com
@@ -23379,6 +23506,7 @@
 *.united.ru
 *.unity.com
 *.unity3d.com
+*.unityads.unity3d.com
 *.universalbeijingresort.com
 *.universalhorrorunleashed.com
 *.universalkidsresort.com
@@ -23439,6 +23567,7 @@
 *.urasma.com
 *.urbandictionary.com
 *.urbansurvival.com
+*.urchin.com
 *.urchin.com
 *.urduvoa.com
 *.urhtbooks.com
@@ -23533,6 +23662,7 @@
 *.v2.hysteria.network
 *.v2ex.co
 *.v2ex.com
+*.v2ex.pro
 *.v2fly.org
 *.v2ph.com
 *.v2ray.com
@@ -26274,11 +26404,16 @@
 *.youtube.co.id
 *.youtube.co.il
 *.youtube.co.in
+*.youtube.co.it
 *.youtube.co.jp
 *.youtube.co.ke
 *.youtube.co.kr
 *.youtube.co.ma
+*.youtube.co.me
+*.youtube.co.ni
+*.youtube.co.nl
 *.youtube.co.nz
+*.youtube.co.rs
 *.youtube.co.th
 *.youtube.co.tz
 *.youtube.co.ug
@@ -26296,6 +26431,7 @@
 *.youtube.com.br
 *.youtube.com.by
 *.youtube.com.co
+*.youtube.com.cy
 *.youtube.com.do
 *.youtube.com.ec
 *.youtube.com.ee
@@ -26309,6 +26445,7 @@
 *.youtube.com.hr
 *.youtube.com.jm
 *.youtube.com.jo
+*.youtube.com.kh
 *.youtube.com.kw
 *.youtube.com.lb
 *.youtube.com.lv
@@ -26341,6 +26478,7 @@
 *.youtube.cz
 *.youtube.de
 *.youtube.dk
+*.youtube.ec
 *.youtube.ee
 *.youtube.es
 *.youtube.fi
@@ -26349,8 +26487,10 @@
 *.youtube.gr
 *.youtube.gt
 *.youtube.hk
+*.youtube.hn
 *.youtube.hr
 *.youtube.hu
+*.youtube.id
 *.youtube.ie
 *.youtube.in
 *.youtube.iq
@@ -26361,6 +26501,7 @@
 *.youtube.kr
 *.youtube.kz
 *.youtube.la
+*.youtube.li
 *.youtube.lk
 *.youtube.lt
 *.youtube.lu
@@ -26402,6 +26543,7 @@
 *.youtube.ug
 *.youtube.uy
 *.youtube.vn
+*.youtubebrandcast.com
 *.youtubecisco.com
 *.youtubeeducation.com
 *.youtubefanfest.com
@@ -26414,6 +26556,8 @@
 *.youtubego.in
 *.youtubekids.com
 *.youtubemobilesupport.com
+*.youtubemusic.com
+*.youtubetv.com
 *.youversion.com
 *.youversionapi.com
 *.youwin.com
@@ -26427,6 +26571,7 @@
 *.ysav184.xyz
 *.ysg-link.sbs
 *.yskg-ber.buzz
+*.ysm.yahoo.com
 *.ysporn.com
 *.ysx-mm.com
 *.yt.be
@@ -26690,91 +26835,91 @@
 *.zzdh99.com
 *.zzgays.com
 *.zzycdz.com
-1l-hit.mail.ru
-1l-hit.vkplay.ru
+1l-hit.mail.ru:@ads
+1l-hit.vkplay.ru:@ads
 1password.drift.click
 a4e8s8k3.map2.ssl.hwcdn.net
-ad-channel.diwodiwo.xyz
-ad-display.diwodiwo.xyz
-ad.ozone.ru
-ad4.mail.ru
-adblogger.vk.com
-adblogger.vk.ru
-adeventtracker.spotify.com
-adfstat.yandex.ru
+ad-channel.diwodiwo.xyz:@ads
+ad-display.diwodiwo.xyz:@ads
+ad.ozone.ru:@ads
+ad4.mail.ru:@ads
+adblogger.vk.com:@ads
+adblogger.vk.ru:@ads
+adeventtracker.spotify.com:@ads
+adfstat.yandex.ru:@ads
 adobeereg.com
-ads-gate.wildberries.ru
-ads-img.mozilla.org
-ads-integration.rustore.ru
-ads-media.wildberries.ru
-ads.dahlmessenger.com
-ads.icq.com
-ads.mozilla.org
-ads.rustore.ru
-ads.vk.com
-ads.vk.ru
-ads.wildberries.ru
-ads.yandex.com
-ads.yango.com
-adsapp.dahlmessenger.com
-adsapp.stage.telega.info
-adsapp.telega.info
-adsdk.yandex.ru
-adstudio-assets.scdn.co
-adv.ozon.ru
-adv.rustore.ru
-adv.vk.ru
-advert-api-sandbox.wb.ru
-advert-api-sandbox.wildberries.ru
-advert-api.wb.ru
-advert-api.wildberries.ru
-advert-media-api.wb.ru
-advert-media-api.wildberries.ru
-advk.vk.ru
+ads-gate.wildberries.ru:@ads
+ads-img.mozilla.org:@ads
+ads-integration.rustore.ru:@ads
+ads-media.wildberries.ru:@ads
+ads.dahlmessenger.com:@ads
+ads.icq.com:@ads
+ads.mozilla.org:@ads
+ads.rustore.ru:@ads
+ads.vk.com:@ads
+ads.vk.ru:@ads
+ads.wildberries.ru:@ads
+ads.yandex.com:@ads
+ads.yango.com:@ads
+adsapp.dahlmessenger.com:@ads
+adsapp.stage.telega.info:@ads
+adsapp.telega.info:@ads
+adsdk.yandex.ru:@ads
+adstudio-assets.scdn.co:@ads
+adv.ozon.ru:@ads
+adv.rustore.ru:@ads
+adv.vk.ru:@ads
+advert-api-sandbox.wb.ru:@ads
+advert-api-sandbox.wildberries.ru:@ads
+advert-api.wb.ru:@ads
+advert-api.wildberries.ru:@ads
+advert-media-api.wb.ru:@ads
+advert-media-api.wildberries.ru:@ads
+advk.vk.ru:@ads
 agb9r0ad.qllfkl.com
-agency-adv.ozon.ru
-alt-r.my.com
-alt1-mtalk.google.com
-alt2-mtalk.google.com
-alt3-mtalk.google.com
-alt4-mtalk.google.com
-alt5-mtalk.google.com
-alt6-mtalk.google.com
-amc.yandex.ru
-an.mail.ru
-analytics-adv.ozon.ru
-analytics-stage.wildberries.ru
-analytics.google.com
-analytics.mobile.yandex.net
-analytics.vk.ru
-analytics.wildberries.ru
+agency-adv.ozon.ru:@ads
+alt-r.my.com:@ads
+alt1-mtalk.google.com:@!cn
+alt2-mtalk.google.com:@!cn
+alt3-mtalk.google.com:@!cn
+alt4-mtalk.google.com:@!cn
+alt5-mtalk.google.com:@!cn
+alt6-mtalk.google.com:@!cn
+amc.yandex.ru:@ads
+an.mail.ru:@ads
+analytics-adv.ozon.ru:@ads
+analytics-stage.wildberries.ru:@ads,@telemetry
+analytics.google.com:@ads
+analytics.mobile.yandex.net:@ads,@telemetry
+analytics.vk.ru:@ads
+analytics.wildberries.ru:@ads,@telemetry
 angle.com.tw
-api-eu.carrotquest.app
-api-eu.carrotquest.io
-api-js.mindbox.ru
+api-eu.carrotquest.app:@ads
+api-eu.carrotquest.io:@ads
+api-js.mindbox.ru:@ads
 api-p.videomarket.jp
-api-ru.carrotquest.app
-api-ru.carrotquest.io
-api-ru.mindbox.cloud
-api-secure.carrotquest.app
-api-secure.carrottrack.app
-api-staging.mindbox.ru
-api.carrotquest.app
-api.carrotquest.io
-api.carrottrack.app
-api.dashly.app
-api.dashlytrack.app
-api.mindbox.cloud
-api.mindbox.ru
+api-ru.carrotquest.app:@ads
+api-ru.carrotquest.io:@ads
+api-ru.mindbox.cloud:@ads
+api-secure.carrotquest.app:@ads
+api-secure.carrottrack.app:@ads
+api-staging.mindbox.ru:@ads
+api.carrotquest.app:@ads
+api.carrotquest.io:@ads
+api.carrottrack.app:@ads
+api.dashly.app:@ads
+api.dashlytrack.app:@ads
+api.mindbox.cloud:@ads
+api.mindbox.ru:@ads
 aurora-customization-usw2.lithium.com
-b2.mail.ru
+b2.mail.ru:@ads
 bbs.boingboing.net
 beck-online.beck.de
-beginners-adv.ozon.ru
+beginners-adv.ozon.ru:@ads
 blizzard.nefficient.co.kr
-bloodhound.spotify.com
-browser-intake-datadoghq.com
-bs.mail.ru
+bloodhound.spotify.com:@ads
+browser-intake-datadoghq.com:@ads,@telemetry
+bs.mail.ru:@ads
 bybit.ada.support
 cbsi.live.ott.irdeto.com
 cbsplaylistserver.aws.syncbak.com
@@ -26782,58 +26927,58 @@ cbsservice.aws.syncbak.com
 cdn-spotify-experiments.conductrics.com
 cdn.js7k.com
 cisco.evergage.com
-clck.yandex.com
-clck.yandex.net
-clck.yango.com
-click.rustore.ru
-copilot-telemetry-service.githubusercontent.com
-copilot-telemetry.githubusercontent.com
+clck.yandex.com:@ads
+clck.yandex.net:@ads
+clck.yango.com:@ads
+click.rustore.ru:@ads
+copilot-telemetry-service.githubusercontent.com:@telemetry
+copilot-telemetry.githubusercontent.com:@telemetry
 courses.myecnu.org
 crl.versign.net
 databank.worldbank.org
 datarouter.apps.netherrealm.com
-dc.applicationinsights.azure.com
-dc.services.visualstudio.com
+dc.applicationinsights.azure.com:@telemetry
+dc.services.visualstudio.com:@telemetry
 deribit.cdn.prismic.io
 deutschewelle.h-cdn.com
-disney.my.sentry.io
+disney.my.sentry.io:@ads,@telemetry
 dl.begellhouse.com
 elib.maruzen.co.jp
 f3b7q2p3.ssl.hwcdn.net
 faronics.kayako.com
-firebaselogging-pa.googleapis.com
-firebaselogging.googleapis.com
+firebaselogging-pa.googleapis.com:@telemetry
+firebaselogging.googleapis.com:@telemetry
 firstsearch.oclc.org
 github-api.arkoselabs.com
 gitlab-assets.oss-cn-hongkong.aliyuncs.com
 gog-cdn-lumen.secure2.footprint.net
-google-analytics-suite.ozon.ru
+google-analytics-suite.ozon.ru:@ads
 hb4bbbbb.pmhcjk.com
 holoxx.f5.si
 hpstore.corpmerchandise.com
-http-intake.logs.us5.datadoghq.com
+http-intake.logs.us5.datadoghq.com:@telemetry
 hub.slarker.me
 i.jeded.com
 imperial.insendi.com
-incoming-telemetry.thunderbird.net
-incoming.telemetry.mozilla.org
-informer.yandex.ru
+incoming-telemetry.thunderbird.net:@telemetry
+incoming.telemetry.mozilla.org:@telemetry
+informer.yandex.ru:@ads
 licdn.cn.cdn20.com
 link.theplatform.com
 live-patreon-marketing.pantheonsite.io
-live.applicationinsights.azure.com
-log.strm.yandex.ru
-loyalnost-adv.ozon.ru
-marketing-info.wildberries.ru
-marketplace-sentry.wb.ru
-mc.yandex.com
-mc.yandex.net
-mc.yango.com
+live.applicationinsights.azure.com:@telemetry
+log.strm.yandex.ru:@ads,@telemetry
+loyalnost-adv.ozon.ru:@ads
+marketing-info.wildberries.ru:@ads
+marketplace-sentry.wb.ru:@ads,@telemetry
+mc.yandex.com:@ads,@telemetry
+mc.yandex.net:@ads,@telemetry
+mc.yango.com:@ads,@telemetry
 medone-education.thieme.com
-mtalk.google.com
+mtalk.google.com:@!cn
 muse.jhu.edu
 nbbb1bb7.pmhcjk.com
-new-adv.ozon.ru
+new-adv.ozon.ru:@ads
 ntp.time.nl
 ntp.ufe.cz
 ntp0.ntp-servers.net
@@ -26848,33 +26993,34 @@ ntp6.ntp-servers.net
 ntp7.ntp-servers.net
 ntppool1.time.nl
 ntppool2.time.nl
-o1158394.ingest.us.sentry.io
-o207216.ingest.sentry.io
-o207216.ingest.us.sentry.io
-o33249.ingest.sentry.io
-o33249.ingest.us.sentry.io
-o4504926511693824.ingest.sentry.io
+o1158394.ingest.us.sentry.io:@telemetry
+o207216.ingest.sentry.io:@ads,@telemetry
+o207216.ingest.us.sentry.io:@ads,@telemetry
+o30969.ingest.us.sentry.io:@ads,@telemetry
+o33249.ingest.sentry.io:@ads,@telemetry
+o33249.ingest.us.sentry.io:@ads,@telemetry
+o4504926511693824.ingest.sentry.io:@ads,@telemetry
 ood.opsource.net
-openai.qualtrics.com
-p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
-p16-tiktokcdn-com.akamaized.net
-pixel.rustore.ru
-pixel.yandex.com
-prodvizhenie-adv.ozon.ru
+openai.qualtrics.com:@ads
+p16-tiktok-dm-sticker-sign-sg.ibyteimg.com:@!cn
+p16-tiktokcdn-com.akamaized.net:@!cn
+pixel.rustore.ru:@ads
+pixel.yandex.com:@ads
+prodvizhenie-adv.ozon.ru:@ads
 public-us-pingsx.api.clonoth.com
 q676790b.pmhcjk.com
-questions-adv.ozon.ru
-r0.mail.ru
-r0.mradx.net
-r1.mail.ru
-reklama.mail.ru
-report.ap.yandex-net.ru
+questions-adv.ozon.ru:@ads
+r0.mail.ru:@ads
+r0.mradx.net:@ads
+r1.mail.ru:@ads
+reklama.mail.ru:@ads
+report.ap.yandex-net.ru:@ads
 rink.hockeyapp.net
-roovza-launches.appsflyersdk.com
-roovza.inapps.appsflyersdk.com
-roovza.launches.appsflyersdk.com
-roovza.skadsdk.appsflyersdk.com
-rs.mail.ru
+roovza-launches.appsflyersdk.com:@!cn
+roovza.inapps.appsflyersdk.com:@!cn
+roovza.launches.appsflyersdk.com:@!cn
+roovza.skadsdk.appsflyersdk.com:@!cn
+rs.mail.ru:@ads
 rss.4040940.xyz
 rss.datuan.dev
 rss.littlebaby.life
@@ -26891,62 +27037,60 @@ rsshub.rssforever.com
 rsshub.umzzz.com
 rsshub.woodland.cafe
 rsshub2.asailor.org
-rt.services.visualstudio.com
-sa78gs.wpc.edgecastcdn.net
-sentry-ng.g.smailru.net
-sentry.dev-my.com
-sentry.dev-my.games
-sentry.hetzner.company
-sentry.iptv.rt.ru
-sentry.mindbox.ru
-sentry.ozon.ru
-sentry.popmechanic.ru
-sentry.ppy.sh
-sentry.rustore.ru
-sentry.viqeo.tv
-sentry.wb.ru
-sni1dcb6gl.wpc.edgecastcdn.net
-srch-telemeter10.g.smailru.net
-stacks.vk-portal.net
-stats.avito.ru
-stats.dahlmessenger.com
-stats.dev.telega.info
-stats.rustore.ru
-stats.telega.info
-stats.vk-portal.net
+rt.services.visualstudio.com:@telemetry
+sentry-ng.g.smailru.net:@ads,@telemetry
+sentry.dev-my.com:@ads,@telemetry
+sentry.dev-my.games:@ads,@telemetry
+sentry.hetzner.company:@ads,@telemetry
+sentry.iptv.rt.ru:@ads,@telemetry
+sentry.mindbox.ru:@ads,@telemetry
+sentry.ozon.ru:@ads,@telemetry
+sentry.popmechanic.ru:@ads,@telemetry
+sentry.ppy.sh:@telemetry
+sentry.rustore.ru:@ads,@telemetry
+sentry.viqeo.tv:@ads,@telemetry
+sentry.wb.ru:@ads,@telemetry
+srch-telemeter10.g.smailru.net:@ads,@telemetry
+stacks.vk-portal.net:@ads
+stats.avito.ru:@ads,@telemetry
+stats.dahlmessenger.com:@ads,@telemetry
+stats.dev.telega.info:@ads,@telemetry
+stats.rustore.ru:@ads,@telemetry
+stats.telega.info:@ads,@telemetry
+stats.vk-portal.net:@ads,@telemetry
 stdtime.gov.hk
 straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 supercell.helpshift.com
-t.mail.ru
-target.vk.com
+t.mail.ru:@ads
+target.vk.com:@ads
 time.chu.nrc.ca
 time.hko.hk
 time.nrc.ca
 time.smg.gov.mo
 time.ufe.cz
-top-staging.mail.ru
+top-staging.mail.ru:@ads
 ubisoft.siteintercept.qualtrics.com
-visor.sberbank.ru
+visor.sberbank.ru:@ads
 vsmarketplacebadge.apphb.com
-web-analytics.wildberries.ru
-whiteline.mail.ru
+web-analytics.wildberries.ru:@ads,@telemetry
+whiteline.mail.ru:@ads
 widgets.stripst.com
 wrds-www.wharton.upenn.edu
 ws.audioscrobbler.com
-xapi.ozon.by
-xapi.ozon.com
-xapi.ozon.com.by
-xapi.ozon.com.kz
-xapi.ozon.kz
-xapi.ozon.ru
-xapi.ozonru.me
-xray.mail.ru
+xapi.ozon.by:@ads
+xapi.ozon.com.by:@ads
+xapi.ozon.com.kz:@ads
+xapi.ozon.com:@ads
+xapi.ozon.kz:@ads
+xapi.ozon.ru:@ads
+xapi.ozonru.me:@ads
+xray.mail.ru:@ads
 yangzhi.app
 zftksc.cdn-settings.appsflyersdk.com
 zftksc.launches.appsflyersdk.com
 HostRegex: (^|\.)13mei[5-7]\.buzz$
-HostRegex: (^|\.)18jmttios[0-9]{2}\.com$
 HostRegex: (^|\.)18j[efg]\.life$
+HostRegex: (^|\.)18jmttios[0-9]{2}\.com$
 HostRegex: (^|\.)18tv[1-5]\.com$
 HostRegex: (^|\.)1[0-9]{2}\.one$
 HostRegex: (^|\.)2024(3[0-9]|4[0-9]|6[0-9]|7[0-9])\.xyz$
@@ -26957,17 +27101,24 @@ HostRegex: (^|\.)783([a-z][a-z]?)?\.tv$
 HostRegex: (^|\.)7mm0([0-1][0-9]?)?\.com$
 HostRegex: (^|\.)8dgo[1-57-9]\.com$
 HostRegex: (^|\.)91cg([1-9]|[0-9][1-9])?\.com$
-HostRegex: (^|\.)91porna[1-7]?\.com$
+HostRegex: (^|\.)91p[0-9][0-9]?\.com$
 HostRegex: (^|\.)91porn[0-9]?\.store$
 HostRegex: (^|\.)91porn[0-9]{3}\.me$
 HostRegex: (^|\.)91porn[fvxy]\.com$
 HostRegex: (^|\.)91porn\.(best|com|cool|fun|group|party|plus|site|tw|work)$
-HostRegex: (^|\.)91p[0-9][0-9]?\.com$
+HostRegex: (^|\.)91porna[1-7]?\.com$
 HostRegex: (^|\.)91sew1[1-6]\.buzz$
 HostRegex: (^|\.)91wang[1-9]\.com$
 HostRegex: (^|\.)989[a-z]?\.tv$
 HostRegex: (^|\.)99pp[1-9][0-9]\.com$
 HostRegex: (^|\.)9cha[0-9]{2}\.cc$
+HostRegex: (^|\.)[1-5]gaoap\.com$
+HostRegex: (^|\.)[1-9]+aipai\.(com|net)$
+HostRegex: (^|\.)[1-9]+zipai\.(com|net)$
+HostRegex: (^|\.)[1-9]00caocao\.com$
+HostRegex: (^|\.)[3-9]0000sao\.com$
+HostRegex: (^|\.)[a-z]?fulibl\.(cc|com|org|net|xyz)$
+HostRegex: (^|\.)[a-z][1-9][0-9][a-z]\.com$
 HostRegex: (^|\.)aipa(111|222|333|444|555|666|777|888|999)\.life$
 HostRegex: (^|\.)aisejushi(2|3|5|6)\.com$
 HostRegex: (^|\.)aiwei[1-9]{2}\.buzz$
@@ -26983,8 +27134,8 @@ HostRegex: (^|\.)bhzyk[1-9]?\.xyz$
 HostRegex: (^|\.)bibeidh1[6-8]\.cc$
 HostRegex: (^|\.)bilibili3(0[1-9]|1[0-2])\.xyz$
 HostRegex: (^|\.)bjini[0-9]{2}\.buzz$
-HostRegex: (^|\.)byyum([3589]|2[235689]|3[34]|4[1-9]|5[1-79]|6[0134679])?\.com$
 HostRegex: (^|\.)byy[0-9][0-9]?\.icu$
+HostRegex: (^|\.)byyum([3589]|2[235689]|3[34]|4[1-9]|5[1-79]|6[0134679])?\.com$
 HostRegex: (^|\.)cav1(0[2-9]|1[0-9])\.com$
 HostRegex: (^|\.)cgbb([1-9]|1[0-9]|20)\.com$
 HostRegex: (^|\.)chuzs[1-9]{0,2}\.buzz$
@@ -27009,8 +27160,8 @@ HostRegex: (^|\.)hkfg[1-7]\.xyz$
 HostRegex: (^|\.)hs[1-9]{2}\.vip$
 HostRegex: (^|\.)jav777\.(cc|tv|work)$
 HostRegex: (^|\.)javdb\d+\.com$
-HostRegex: (^|\.)jbk0([0-1][0-9]?)?\.com$
 HostRegex: (^|\.)jb[1-9][0-9]\.lol$
+HostRegex: (^|\.)jbk0([0-1][0-9]?)?\.com$
 HostRegex: (^|\.)jdyy[1-9]?\.me$
 HostRegex: (^|\.)jiuse[0-9]{1,3}\.com$
 HostRegex: (^|\.)jmtt\.(app|live|tv|vip)$
@@ -27054,9 +27205,9 @@ HostRegex: (^|\.)sycf[0-9]?\.xyz$
 HostRegex: (^|\.)syjc1[1-6]\.xyz$
 HostRegex: (^|\.)tianbiav([1-9]|1[0-6])?\.com$
 HostRegex: (^|\.)tqav[1-9][0-9]\.com$
+HostRegex: (^|\.)tt[1-2][0-9]\.tv$
 HostRegex: (^|\.)ttghg[1-9][0-9]\.xyz$
 HostRegex: (^|\.)tttv([1-9][0-9]?|100)\.com$
-HostRegex: (^|\.)tt[1-2][0-9]\.tv$
 HostRegex: (^|\.)twav[1-9]\.xyz$
 HostRegex: (^|\.)twseb([1-9][0-9]?)?\.com$
 HostRegex: (^|\.)uu[a-z][1-9][0-9]?\.com$
@@ -27065,8 +27216,8 @@ HostRegex: (^|\.)wmm33[0-5]\.com$
 HostRegex: (^|\.)wyfuli[1-9]\.net$
 HostRegex: (^|\.)xaa[0-9]?\.one$
 HostRegex: (^|\.)xaxy[0-9]{2}\.one$
-HostRegex: (^|\.)xgyy([0-9]{2})?\.vip$
 HostRegex: (^|\.)xg[0-9]{2}\.vip$
+HostRegex: (^|\.)xgyy([0-9]{2})?\.vip$
 HostRegex: (^|\.)xingdh([0-9]{3})?\.xyz$
 HostRegex: (^|\.)xlywz[1-9]?\.cc$
 HostRegex: (^|\.)xomfsp[1-9]?\.buzz$
@@ -27081,18 +27232,11 @@ HostRegex: (^|\.)zh9[0-7]\.net$
 HostRegex: (^|\.)zy[0-9]{4}\.top$
 HostRegex: (^|\.)zztt[1-6][0-9]\.com$
 HostRegex: (^|\.)zzz[1-9][0-9]\.top$
-HostRegex: (^|\.)[1-5]gaoap\.com$
-HostRegex: (^|\.)[1-9]+aipai\.(com|net)$
-HostRegex: (^|\.)[1-9]+zipai\.(com|net)$
-HostRegex: (^|\.)[1-9]00caocao\.com$
-HostRegex: (^|\.)[3-9]0000sao\.com$
-HostRegex: (^|\.)[a-z]?fulibl\.(cc|com|org|net|xyz)$
-HostRegex: (^|\.)[a-z][1-9][0-9][a-z]\.com$
 HostRegex: .+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 HostRegex: .+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+HostRegex: ^[0-9]+vod-adaptive\.akamaized\.net$
 HostRegex: ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 HostRegex: ^epicgames-download\d\.akamaized\.net$
 HostRegex: ^ewcdn[0-9]+\.nowe\.com$
 HostRegex: ^hses[1-7]?\.akamaized\.net$
-HostRegex: ^[0-9]+vod-adaptive\.akamaized\.net$
 *.
