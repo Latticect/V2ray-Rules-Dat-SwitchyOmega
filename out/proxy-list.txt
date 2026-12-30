@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-29 12:59:11
+; 更新时间：2026-12-30 11:46:55
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -927,10 +927,13 @@
 *.adporn.cc
 *.adpornu.xyz
 *.ads-api.duolingo.com
+*.ads-api.tiktok.com
 *.ads-pixiv.net
+*.ads-sg.tiktok.com
 *.ads-twitter.com
 *.ads-twitter.com
 *.ads.sber.ru
+*.ads.tiktok.com
 *.ads.viqeo.tv
 *.ads.yahoo.com
 *.ads.yandex.ru
@@ -1744,6 +1747,7 @@
 *.analtime.org
 *.analvids.com
 *.analytics-alv.google.com
+*.analytics-sg.tiktok.com
 *.analytics.cloud.unity3d.com
 *.analytics.facebook.com
 *.analytics.tiktok.com
@@ -2255,6 +2259,7 @@
 *.applezh.com
 *.applf.com
 *.applfe.com
+*.applicationinsights.azure.com
 *.applicationinsights.io
 *.applicationinsights.net
 *.applle.com
@@ -12464,7 +12469,6 @@
 *.imtintl.com
 *.imzog.com
 *.in-bank.ru
-*.in.applicationinsights.azure.com
 *.inaporn.com
 *.inasian.club
 *.inbox.ru
@@ -12627,6 +12631,7 @@
 *.institut-tibetain.org
 *.instituteofwar.org
 *.insuyo.xyz
+*.int-azure-api.net
 *.intagram.com
 *.intagrm.com
 *.intc.com
@@ -16496,6 +16501,7 @@
 *.namethatpornad.com
 *.namu.wiki
 *.nan-net.com
+*.nano.org
 *.nanopool.org
 *.nantobank.co.jp
 *.nanyang.com
@@ -19798,6 +19804,7 @@
 *.regiongold.com
 *.registerhulu.com
 *.registeridm.com
+*.regprivate.ru
 *.reiporno.com
 *.relap.mail.ru
 *.relateiq.com
@@ -21702,6 +21709,7 @@
 *.starott.com
 *.starp2p.com
 *.starplus.com
+*.starrails.com
 *.starship-ent.com
 *.starsze.icu
 *.start.com
@@ -23605,6 +23613,7 @@
 *.usvimosquito.com
 *.usvimosquitoproject.com
 *.utdstc.com
+*.utopia.cool
 *.utopianpal.com
 *.uug22.com
 *.uug23.com
@@ -24323,6 +24332,7 @@
 *.vmwservices.com
 *.vmwxw.com
 *.vnanchoi.ca
+*.vneshtbank.ru
 *.vnet.link
 *.vnware.net
 *.voa.gov
@@ -25087,6 +25097,7 @@
 *.wimpmusic.com
 *.windows
 *.windows-int.net
+*.windows-ppe.net
 *.windows.com
 *.windows.net
 *.windows.nl
@@ -26848,6 +26859,7 @@ adblogger.vk.ru:@ads
 adeventtracker.spotify.com:@ads
 adfstat.yandex.ru:@ads
 adobeereg.com
+ads-api.twitter.com:@ads
 ads-gate.wildberries.ru:@ads
 ads-img.mozilla.org:@ads
 ads-integration.rustore.ru:@ads
@@ -26937,7 +26949,6 @@ courses.myecnu.org
 crl.versign.net
 databank.worldbank.org
 datarouter.apps.netherrealm.com
-dc.applicationinsights.azure.com:@telemetry
 dc.services.visualstudio.com:@telemetry
 deribit.cdn.prismic.io
 deutschewelle.h-cdn.com
@@ -26966,7 +26977,6 @@ informer.yandex.ru:@ads
 licdn.cn.cdn20.com
 link.theplatform.com
 live-patreon-marketing.pantheonsite.io
-live.applicationinsights.azure.com:@telemetry
 log.strm.yandex.ru:@ads,@telemetry
 loyalnost-adv.ozon.ru:@ads
 marketing-info.wildberries.ru:@ads
@@ -27058,6 +27068,8 @@ stats.dev.telega.info:@ads,@telemetry
 stats.rustore.ru:@ads,@telemetry
 stats.telega.info:@ads,@telemetry
 stats.vk-portal.net:@ads,@telemetry
+stats.wordpress.com:@telemetry
+stats.wp.com:@telemetry
 stdtime.gov.hk
 straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 supercell.helpshift.com
@@ -27239,4 +27251,5 @@ HostRegex: ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 HostRegex: ^epicgames-download\d\.akamaized\.net$
 HostRegex: ^ewcdn[0-9]+\.nowe\.com$
 HostRegex: ^hses[1-7]?\.akamaized\.net$
+HostRegex: ^productionresultssa\d+\.blob\.core\.windows\.net$
 *.
