@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-30 11:46:55
+; 更新时间：2026-12-31 11:54:48
 *.000webhost.com
 *.01.org
 *.02weqj32.com
@@ -940,6 +940,7 @@
 *.ads.yandex
 *.ads.youtube.com
 *.adsadvisor.io
+*.adsbygoogle.com
 *.adsense.com
 *.adsense.com
 *.adsensecustomsearchads.com
@@ -4004,6 +4005,7 @@
 *.blurams.com
 *.blylq.buzz
 *.blz-contentstack.com
+*.blzstatic.com
 *.bm-bank.ru
 *.bmdru.com
 *.bmi.ir
@@ -17304,6 +17306,7 @@
 *.nudelive.com
 *.nudematurewomenpics.com
 *.nudemilfporn.com
+*.nudeov.com
 *.nudes7.com
 *.nudespree.com
 *.nudeteen.org
@@ -19234,6 +19237,7 @@
 *.prostores.com
 *.prostudiobeatscybersale.com
 *.prothots.com
+*.protobuf.dev
 *.proton.me
 *.protondb.com
 *.protonmail.ch
@@ -20435,6 +20439,7 @@
 *.screenwisetrendspanel.com
 *.screw-my-wife.com
 *.scribd.com
+*.scriptcat.org
 *.scripts-for-ucoz.ru
 *.scriptspot.com
 *.scrolller.com
@@ -25215,6 +25220,7 @@
 *.wordpress.tv
 *.work2icu.org
 *.workatruna.com
+*.workbuddy.ai
 *.workerempowerment.org
 *.workers.dev
 *.workplace.com
