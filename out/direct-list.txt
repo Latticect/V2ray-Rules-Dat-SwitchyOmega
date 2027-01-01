@@ -1,5 +1,5 @@
 [SwitchyOmega Conditions]
-; 更新时间：2026-12-31 11:54:48
+; 更新时间：2027-01-01 12:05:10
 ; cn域名都不走代理
 *.cn
 
@@ -5908,6 +5908,7 @@ ff00:*
 *.5dfp.com
 *.5dfsd2.com
 *.5dgz.com
+*.5dinc.com
 *.5ding.com
 *.5dmail.net
 *.5dplay.net
@@ -9171,6 +9172,7 @@ ff00:*
 *.advance.ai
 *.advanced-microsemi.com
 *.advanced-pneumatics.com
+*.advantagex.co
 *.adver.qq.com
 *.advertcn.com
 *.adveteran.com
@@ -9320,6 +9322,7 @@ ff00:*
 *.agelocer.com
 *.agenge.com
 *.agenow.com
+*.agentos-worker.net
 *.agentscope.io
 *.agentyun.com
 *.agentzh.org
@@ -12061,6 +12064,7 @@ ff00:*
 *.attop.com
 *.attri.mobi
 *.attribuly.com
+*.attrifytech.com
 *.atuoyi.com
 *.atwbz.com
 *.atyomi.com
@@ -14504,6 +14508,7 @@ ff00:*
 *.bidianer.com
 *.bidingxing.com
 *.bidizhaobiao.com
+*.bidmatrixdsp.com
 *.bidns.net
 *.bidtoolads.com
 *.biduo.cc
@@ -14548,6 +14553,7 @@ ff00:*
 *.bigdatasafe.org
 *.bigdatastudy.net
 *.bigdatawuhan.com
+*.bigdataxy.com
 *.bigddg.com
 *.bige0.com
 *.bigecko.com
@@ -17648,6 +17654,7 @@ ff00:*
 *.cat898.com
 *.catalike.com
 *.catalyst-loading.com
+*.catarc.tech
 *.catcat321.com
 *.catchingdoll.com
 *.catchyrime.com
@@ -19660,6 +19667,7 @@ ff00:*
 *.chiefpharma.com
 *.chieftin.org
 *.chietom.com
+*.chiffonmai.cloud
 *.chihao.com
 *.chihealbio.com
 *.chiheba.com
@@ -23352,6 +23360,7 @@ ff00:*
 *.comocloud.net
 *.compal.com
 *.companydns.com
+*.compass-fit.jp
 *.compassedu.hk
 *.compevt.com
 *.compgoo.com
@@ -29351,6 +29360,7 @@ ff00:*
 *.dwywood.com
 *.dwywooden.com
 *.dwz.lc
+*.dwz0.cc
 *.dwzhs.com
 *.dwzjd.com
 *.dx-job.com
@@ -30957,6 +30967,7 @@ ff00:*
 *.eoacme-dev.com
 *.eoaluminium.com
 *.eobuwieplonline.com
+*.eodeliver.com
 *.eoeandroid.com
 *.eoemarket.com
 *.eoemarket.net
@@ -31734,6 +31745,7 @@ ff00:*
 *.ezhu.com
 *.ezhun.com
 *.ezhupei.com
+*.ezijing.com
 *.eziot.com
 *.ezjhw.com
 *.ezlippi.com
@@ -40912,6 +40924,7 @@ ff00:*
 *.hainanruiyuan.com
 *.hainanwangdai.com
 *.hainanyouxi.com
+*.hainanyuanyu.com
 *.hainanyuyue.com
 *.hainanzuojia.com
 *.hainawater.com
@@ -42379,6 +42392,7 @@ ff00:*
 *.healthcareyun.com
 *.healthcn.com
 *.healthjd.com
+*.healthlinkiot.com
 *.healthr.com
 *.healthybaike.com
 *.healthych.com
@@ -42932,6 +42946,7 @@ ff00:*
 *.heytapimage.com
 *.heytapmobi.com
 *.heytapugc.com
+*.heytapvideomode.com
 *.heytea.com
 *.heythings-iot.com
 *.heytime.com
@@ -45844,6 +45859,7 @@ ff00:*
 *.huayun.com
 *.huayunfl.com
 *.huayuzj.com
+*.huazan.com
 *.huazhangautomation.com
 *.huazhanggroup.com
 *.huazhen-gs.com
@@ -48253,6 +48269,7 @@ ff00:*
 *.iflyink.com
 *.iflyiot.com
 *.iflynote.com
+*.iflypix.com
 *.iflyread.com
 *.iflyrec.com
 *.iflyresearch.com
@@ -55171,6 +55188,7 @@ ff00:*
 *.kanshuhai.com
 *.kanshushi.com
 *.kansp.com
+*.kantai8.com
 *.kantao.net
 *.kantianqi.net
 *.kantsuu.com
@@ -55348,6 +55366,7 @@ ff00:*
 *.kdclub.net
 *.kdcnu.com
 *.kdf.ink
+*.kdfpy.com
 *.kdgalaxy.com
 *.kdgcsoft.com
 *.kdhaf.com
@@ -55790,6 +55809,8 @@ ff00:*
 *.kingdee.com
 *.kingdee.com.tw
 *.kingdee.org
+*.kingdeect.com
+*.kingdeepay.com
 *.kingdeestar.com
 *.kingdeeyun.com
 *.kingdelgc.com
@@ -58070,6 +58091,7 @@ ff00:*
 *.leisu.com
 *.leisu123.com
 *.leisuapi.com
+*.leisudata.com
 *.leisurelypanda.com
 *.leitaibio.com
 *.leiting.com
@@ -63106,6 +63128,8 @@ ff00:*
 *.micro-game-client.com
 *.micro-x.net
 *.microad-cn.com
+*.microad.jp
+*.microad.net
 *.microaiav.com
 *.microbeee.com
 *.microbell.com
@@ -63398,6 +63422,7 @@ ff00:*
 *.mingjiudu.com
 *.mingjuyoupin.com
 *.minglian.com
+*.mingluji.com
 *.minglunlaw.com
 *.minglv.cc
 *.minglv.com
@@ -63482,6 +63507,7 @@ ff00:*
 *.minipacs.com
 *.miniprogramadmin.com
 *.minirizhi.com
+*.miniscloud.com
 *.minisforum.com
 *.minishops.co
 *.miniso.com
@@ -64345,6 +64371,7 @@ ff00:*
 *.moxuangenet.com
 *.moyangmoyang.com
 *.moyann.com
+*.moyincloud.com
 *.moyoyo.com
 *.moypk.com
 *.moyubuluo.com
@@ -65514,6 +65541,7 @@ ff00:*
 *.nasimobi.com
 *.nasinet.com
 *.naslab.club
+*.nassch.com
 *.nastcorp.com
 *.nasuiyile.com
 *.nasyeo.com
@@ -66332,6 +66360,7 @@ ff00:*
 *.nightmare.press
 *.nihao.net
 *.nihaoafrica.org
+*.nihaocdn.com
 *.nihaodd.com
 *.nihaotv.net
 *.nihaotw.com
@@ -69135,6 +69164,7 @@ ff00:*
 *.packsky.com
 *.packtom.com
 *.packty.com
+*.packyapi.com
 *.pacmantwo.com
 *.pacs-plus.com
 *.pactera.com
@@ -72369,6 +72399,7 @@ ff00:*
 *.qingyun.com
 *.qingyuntrip.com
 *.qingyunzu.com
+*.qingyxr.com
 *.qingzhanshi.com
 *.qingzhicheng.com
 *.qingzhiwenku.com
@@ -74897,6 +74928,7 @@ ff00:*
 *.roadsignads.com
 *.roadtoempress.com
 *.roadwaygroup.com
+*.roai.cloud
 *.roai.shop
 *.roaing.com
 *.robam.com
@@ -75232,6 +75264,7 @@ ff00:*
 *.rthpc.com
 *.rtmap.com
 *.rtmobi.cc
+*.rtnsvc.com
 *.rtprc.org
 *.rtrrx.com
 *.rtsaas.com
@@ -77900,6 +77933,7 @@ ff00:*
 *.shanglushan.com
 *.shanglv51.com
 *.shangnaxue.net
+*.shangou.com
 *.shangpin.com
 *.shangpinshou.com
 *.shangpo.com
@@ -81610,6 +81644,7 @@ ff00:*
 *.spsicloudport.com
 *.spsisctgroup.com
 *.spsisncl.com
+*.spsspro.com
 *.spst1.com
 *.spst2.com
 *.spsy.org
@@ -85095,6 +85130,7 @@ ff00:*
 *.tebiefuza.cloud
 *.tebiezhuan.com
 *.teboncapital.com
+*.tec-do.com
 *.tec73.com
 *.tecbbs.com
 *.tecenet.com
@@ -85978,6 +86014,7 @@ ff00:*
 *.tianheoil.com
 *.tianhepiano.com
 *.tianheplaza.com
+*.tianheshiye.com
 *.tianhetech.com
 *.tianhongchina.com
 *.tianhonglaser.com
@@ -93330,6 +93367,7 @@ ff00:*
 *.wkdimg.com
 *.wkdty.com
 *.wkepu.com
+*.wkfm.net
 *.wkhub.com
 *.wkimg.com
 *.wklken.me
@@ -95397,6 +95435,7 @@ ff00:*
 *.xfannix.com
 *.xfaqwlw.com
 *.xfb315.com
+*.xfb365.com
 *.xfbst.com
 *.xfcjn.com
 *.xfcn.com
@@ -95813,6 +95852,7 @@ ff00:*
 *.xianyang888.com
 *.xianyongyong.com
 *.xianyouhe.com
+*.xianyu.com
 *.xianyuange.com
 *.xianyudanji.net
 *.xianyugame.com
@@ -96133,6 +96173,7 @@ ff00:*
 *.xiaopaotec.com
 *.xiaopeiqing.com
 *.xiaopeng.com
+*.xiaopeng.link
 *.xiaophy.com
 *.xiaopi.com
 *.xiaopinchuxing.com
@@ -98456,6 +98497,7 @@ ff00:*
 *.xundupdf.com
 *.xunfan.net
 *.xunfang.com
+*.xunfeihealthcare.com
 *.xunfeivr.com
 *.xunfeixxj.com
 *.xungejiang.com
@@ -101720,6 +101762,7 @@ ff00:*
 *.yonjan.com
 *.yonkersz.com
 *.yonlive.com
+*.yonsuite.com
 *.yonthin.com
 *.yonyou.com
 *.yonyouaud.com
@@ -102994,6 +103037,7 @@ ff00:*
 *.yundangnet.com
 *.yundaomen.com
 *.yundasys.com
+*.yundeeiot.com
 *.yundianseo.com
 *.yundiantech.com
 *.yundingdun.com
@@ -103130,6 +103174,7 @@ ff00:*
 *.yunmianqian.com
 *.yunmoseo.com
 *.yunmoxing.com
+*.yunmu.plus
 *.yunn-tech.com
 *.yunna.me
 *.yunnan.vip
@@ -103603,6 +103648,7 @@ ff00:*
 *.yxtidc.com
 *.yxtk.xyz
 *.yxttzb.com
+*.yxtv.online
 *.yxtvg.com
 *.yxuankeji.com
 *.yxun.net
@@ -107366,6 +107412,7 @@ ff00:*
 *.zmnh.com
 *.zmnjtwx.com
 *.zmnoa.com
+*.zmoyun.com
 *.zmpal.com
 *.zmqdez.ru
 *.zmqh.com
